@@ -199,3 +199,12 @@ mob-store/
 ---
 
 © 2026 Mob-Store. All Rights Reserved.
+
+
+## Project links and security note
+
+- **Live demo:** https://mobilewebstore.42web.io/
+- **Author:** [Vaibhav Pratap Singh](https://github.com/Vbhv-1501) — Kanpur, India
+- **Portfolio:** https://vbhv1501portfolio.netlify.app/
+
+> Before using this project in production, change every default or demo credential, review the payment configuration, and keep database credentials outside version control.
